@@ -1,0 +1,14 @@
+// {
+//     "python-envs.defaultEnvManager": "ms-python.python:system",
+//     "files.associations": {
+//         "plyconfig.json": "jsonc"
+//     }
+// }
+
+{
+    "python.defaultInterpreterPath": "/usr/bin/python",
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "files.associations": {
+        "plyconfig.json": "jsonc"
+    }
+}

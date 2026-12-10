@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow / TensorBoard
+logs/
+weights/
+*.h5
+*.keras
+*.ckpt*
+
+# Datasets
+05_Datasets/*
+!05_Datasets/.gitkeep
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated agent runtime
+.github/modernize/
