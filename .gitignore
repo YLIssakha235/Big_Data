@@ -34,3 +34,6 @@ Desktop.ini
 
 # Generated agent runtime
 .github/modernize/
+
+# Teacher's workshop correction
+/02_Workshops/01_Artificial_Neural_Networks/Correction/
