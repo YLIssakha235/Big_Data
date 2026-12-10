@@ -1,25 +1,16 @@
-# GPU, jupyter interpreter, base image
-#FROM tensorflow/tensorflow:latest-gpu-jupyter
+# Configurable base image (CPU by default)
+ARG TF_IMAGE=tensorflow/tensorflow:latest-jupyter
 
-# GPU, python interpreter, base image
-# FROM tensorflow/tensorflow:latest-gpu
+FROM ${TF_IMAGE}
 
-# CPU, jupyter interpreter, base image
-FROM tensorflow/tensorflow:latest-jupyter
-
-# CPU, python interpreter, base image
-# FROM tensorflow/tensorflow
-
-# uncomment if no GPU
-# FROM tensorflow/tensorflow
-
-# Définit le répertoire de travail dans le conteneur
+# Working directory
 WORKDIR /app/tf
 
-# Copie le fichier Python et les dépendances
-COPY ./requirements.txt /app/tf/
+# Python dependencies
+COPY requirements.txt constraints.txt /app/tf/
 
-# Installe les dépendances Python spécifiées dans le fichier requirements.txt
-RUN pip install -r requirements.txt
+# Optional version constraints
+ARG PIP_CONSTRAINTS=""
 
-
+# Install Python dependencies
+RUN pip install ${PIP_CONSTRAINTS} -r requirements.txt
